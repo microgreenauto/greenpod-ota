@@ -1,6 +1,6 @@
 {
   "tag": "v1.0.15-R15",
-  "latestFirmware": "GP3-GPCODE004-MG11-R8",
+  "latestFirmware": "GP3-GPCODE004-MG11-R15",
   "manifestUrl": "https://microgreenauto.github.io/greenpod-ota/manifest.json",
   "pods": {
     "GP-0001": {
