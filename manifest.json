@@ -1,43 +1,43 @@
 {
-  "tag": "v1.0.29-R18",
-  "latestFirmware": "GP3-GPCODE004-MG11-R18",
+  "tag": "v1.0.31-R19",
+  "latestFirmware": "GP3-GPCODE004-MG11-R19",
   "manifestUrl": "https://microgreenauto.github.io/greenpod-ota/manifest.json",
   "pods": {
     "GP-0001": {
-      "latestFirmware": "GP3-GPCODE004-MG11-R18",
+      "latestFirmware": "GP3-GPCODE004-MG11-R19",
       "pcbRevision": "pcb-v1",
-      "sha256": "c9c26db543c00f6b4ad6c70ef3cb2a7a0b295de0594c119f86a2c37ffcbe0d36",
-      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.29-R18/GP-0001_R18.ino.bin"
+      "sha256": "4f0a43f00e63fc56ed98ce60258e64fb8254b827e117292b6660b994d10a2b77",
+      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.31-R19/GP-0001_R19.ino.bin"
     },
     "GP-0002": {
-      "latestFirmware": "GP3-GPCODE004-MG11-R18",
+      "latestFirmware": "GP3-GPCODE004-MG11-R19",
       "pcbRevision": "pcb-v1",
-      "sha256": "9f98a0592f527227075b5a62a443fa49a4ee0a0dd3fc8cecc245c277fdcee55e",
-      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.29-R18/GP-0002_R18.ino.bin"
+      "sha256": "0ded41d8223a59af8be83e0f8e09de5d3bfe7110efbda585c7ade68ba099bf05",
+      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.31-R19/GP-0002_R19.ino.bin"
     },
     "GP-0003": {
-      "latestFirmware": "GP3-GPCODE004-MG11-R11",
+      "latestFirmware": "GP3-GPCODE004-MG11-R12",
       "pcbRevision": "legacy-v2",
-      "sha256": "45c60da7b5596c1cccabb698f92ee8323b3b99de18b26f7d06cfc90f565d9f55",
-      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.29-R18/GP-0003_R11.ino.bin"
+      "sha256": "d09f436cc4276dc2d945c8caa2c560cfce502b9525de46b664c71cbe1755c200",
+      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.31-R19/GP-0003_R12.ino.bin"
     },
     "GP-0004": {
-      "latestFirmware": "GP3-GPCODE004-MG11-R18",
+      "latestFirmware": "GP3-GPCODE004-MG11-R19",
       "pcbRevision": "pcb-v1",
-      "sha256": "1f44e92b75d172a7751eaa90dab6b619cf9b08b13d05316ffb5e3f9dc8dc1f7d",
-      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.29-R18/GP-0004_R18.ino.bin"
+      "sha256": "827fec3d0f535b01e6c00427281e34bd1eba2d7e22192b0e5372afad0557577e",
+      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.31-R19/GP-0004_R19.ino.bin"
     },
     "GP-0005": {
-      "latestFirmware": "GP3-GPCODE004-MG11-R18",
+      "latestFirmware": "GP3-GPCODE004-MG11-R19",
       "pcbRevision": "pcb-v1",
-      "sha256": "53069f7981fa89050abd60a25583c2fb8ea8044c0f18d6e4160ee468b6c854ad",
-      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.29-R18/GP-0005_R18.ino.bin"
+      "sha256": "7227d00934b053adaac662f10c784f8949f3d4846491c60400ded243fb788d63",
+      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.31-R19/GP-0005_R19.ino.bin"
     },
     "GP-0006": {
-      "latestFirmware": "GP3-GPCODE004-MG11-R18",
+      "latestFirmware": "GP3-GPCODE004-MG11-R19",
       "pcbRevision": "pcb-v1",
-      "sha256": "ff9d29b7f9a46acfe2e1eb74c26d3392a0a24e53a976313aebb75665d716e1ca",
-      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.29-R18/GP-0006_R18.ino.bin"
+      "sha256": "94672d9ab851cc35ee1c18bd1da64edf18565bed2e9f4ac8077b8f7d75caa829",
+      "url": "https://microgreenauto.github.io/greenpod-ota/releases/v1.0.31-R19/GP-0006_R19.ino.bin"
     }
   }
 }
